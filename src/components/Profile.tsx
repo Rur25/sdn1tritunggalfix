@@ -76,7 +76,7 @@ const Profile = () => {
 
             <div className="relative">
               <div className="bg-gradient-to-r from-blue-50 to-yellow-50 rounded-3xl p-8">
-                <img src="https://images.pexels.com/photos/8613072/pexels-photo-8613072.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Gedung SD 1 Tritunggal" className="w-full h-80 object-cover rounded-2xl shadow-lg" />
+                <img src="https://i.pinimg.com/736x/a9/d8/90/a9d890649fedb9a454089eff3749b16d.jpg" />
                 <div className="absolute -bottom-4 -left-4 bg-yellow-400 text-gray-800 px-6 py-3 rounded-2xl font-bold shadow-lg">
                   <School className="inline h-5 w-5 mr-2" />
                   Sejak 1972
