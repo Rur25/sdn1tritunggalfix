@@ -225,7 +225,7 @@ const Footer = () => {
           <div className="mt-6 pt-6 border-t border-gray-800">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
               <div>
-                <div className="text-2xl font-bold text-yellow-400">35+</div>
+                <div className="text-2xl font-bold text-yellow-400">50+</div>
                 <div className="text-gray-400 text-sm">Tahun Pengalaman</div>
               </div>
               <div>
