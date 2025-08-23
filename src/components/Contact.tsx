@@ -311,7 +311,7 @@ const Contact = () => {
                    
                   </div>
 
-                 
+                    <div>
                       <h3 className="font-semibold text-gray-800">Jam Kunjungan</h3>
                       <p className="text-gray-600">
                         Senin - Jumat: 08:00 - 15:00
