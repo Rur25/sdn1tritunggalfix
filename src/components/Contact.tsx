@@ -308,16 +308,7 @@ const Contact = () => {
 
                   <div className="flex items-start">
                     <School className="h-5 w-5 text-blue-600 mr-3 mt-1 flex-shrink-0" />
-                    <div>
-                      <h3 className="font-semibold text-gray-800">Transportasi Umum</h3>
-                      <p className="text-gray-600">
-                        Bus: Jalur 123, 456 (Halte Sekolah Tritunggal)
-                        <br />
-                        Stasiun terdekat: Stasiun Pendidikan (800m)
-                      </p>
-                    </div>
-                  </div>
-
+                    
                   <div className="flex items-start">
                     <Calendar className="h-5 w-5 text-blue-600 mr-3 mt-1 flex-shrink-0" />
                     <div>
