@@ -25,7 +25,7 @@ const Teachers = () => {
     },
     {
       id: 3,
-      name: 'Ibu Retno Wulandari, S.Pd',
+      name: 'Titik Widowati, S.Pd',
       position: 'Guru Kelas 2B',
       subject: 'Guru Kelas',
       education: 'S1 PGSD',
