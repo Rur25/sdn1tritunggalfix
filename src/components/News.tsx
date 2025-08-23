@@ -8,7 +8,7 @@ const News = () => {
     {
       id: 1,
       title: 'Penerimaan Siswa Baru Tahun Ajaran 2024/2025',
-      excerpt: 'SD 1 Tritunggal membuka pendaftaran siswa baru untuk tahun ajaran 2024/2025 dengan berbagai program unggulan dan fasilitas modern.',
+      excerpt: 'Siapa bilang sekolah di desa tak bisa menorehkan sejarah? Hari ini, SDN 1 Tritunggal membuktikan bahwa semangat, kerja keras, dan doa tulus mampu mengantarkan mereka berdiri di panggung tertinggi, meraih Juara CASN se-Kabupaten Babat.',
       content: 'Pendaftaran dibuka mulai 1 Februari hingga 31 Maret 2024. Calon siswa dapat mendaftar secara online melalui website sekolah atau datang langsung ke kantor administrasi.',
       date: '15 Januari 2024',
       time: '08:00',
