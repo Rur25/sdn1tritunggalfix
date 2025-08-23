@@ -31,7 +31,7 @@ const Header: React.FC<HeaderProps> = ({ activeSection, setActiveSection, scroll
               <School className="h-8 w-8 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-gray-800">SD 1 Tritunggal</h1>
+              <h1 className="text-xl font-bold text-gray-800">SDN 1 Tritunggal</h1>
               <p className="text-xs text-gray-600">Sekolah Dasar Berkualitas</p>
             </div>
           </div>
