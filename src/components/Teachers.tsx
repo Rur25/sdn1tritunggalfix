@@ -15,7 +15,7 @@ const Teachers = () => {
     },
     {
       id: 2,
-      name: 'Bapak Ahmad Fauzi, S.Pd',
+      name: 'H. Mat Jais, S.Pd',
       position: 'Guru Kelas 1A',
       subject: 'Guru Kelas',
       education: 'S1 Pendidikan Dasar',
