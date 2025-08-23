@@ -34,6 +34,8 @@ const Home = () => {
     <div className="animate-fade-in">
       {/* Hero Section */}
       <section className="relative bg-gradient-to-r from-blue-600 via-blue-500 to-purple-600 text-white section-padding">
+        style={{ backgroundImage: "url('/images/contoh.jpg')" }}
+        
         <div className="absolute inset-0 bg-black opacity-10"></div>
         <div className="relative max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
