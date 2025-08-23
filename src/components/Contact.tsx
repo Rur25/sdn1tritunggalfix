@@ -282,7 +282,7 @@ const Contact = () => {
                 {/* Google Maps Embed */}
                 <div className="mb-6">
                   <iframe
-                    src="https://maps.app.goo.gl/RnoYnW1nMpsrSRRm8"
+                    src="https://www.google.com/maps/place/SD+Negeri+1+Tritunggal/@-7.0982743,112.2544089,17z/data=!4m15!1m8!3m7!1s0x2e77f32576702b31:0x4fdce865797fe7b4!2sSD+Negeri+1+Tritunggal!8m2!3d-7.0982796!4d112.2569892!10e1!16s%2Fg%2F1hm400pkx!3m5!1s0x2e77f32576702b31:0x4fdce865797fe7b4!8m2!3d-7.0982796!4d112.2569892!16s%2Fg%2F1hm400pkx?entry=ttu&g_ep=EgoyMDI1MDgxOS4wIKXMDSoASAFQAw%3D%3D"
                     width="100%"
                     height="300"
                     style={{ border: 0 }}
