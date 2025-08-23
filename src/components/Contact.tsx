@@ -301,7 +301,7 @@ const Contact = () => {
                       <p className="text-gray-600">
                         Jl. Pendidikan No. 123, Kelurahan Tritunggal
                         <br />
-                        Kecamatan Pendidikan, Kota Edukatif 12345
+                        Kecamatan Babat, Kota Lamongan
                       </p>
                     </div>
                   </div>
