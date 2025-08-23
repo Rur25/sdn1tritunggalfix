@@ -18,10 +18,7 @@ const Teachers = () => {
       name: 'Bapak Ahmad Fauzi, S.Pd',
       position: 'Guru Kelas 1A',
       subject: 'Guru Kelas',
-      education: 'S1 PGSD',
-      experience: '12 tahun',
-      achievements: ['Guru Berprestasi Tingkat Kabupaten', 'Sertifikat Pembelajaran Kreatif'],
-      email: 'ahmad.fauzi@sd1tritunggal.sch.id',
+      
       image: 'https://images.pexels.com/photos/8613069/pexels-photo-8613069.jpeg?auto=compress&cs=tinysrgb&w=400',
       description: 'Spesialis dalam pembelajaran anak usia dini dengan pendekatan yang menyenangkan.'
     },
