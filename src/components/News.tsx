@@ -27,7 +27,7 @@ const News = () => {
       author: 'Guru Matematika',
       category: 'Prestasi',
       featured: false,
-      image: 'https://images.pexels.com/photos/8613072/pexels-photo-8613072.jpeg?auto=compress&cs=tinysrgb&w=800'
+      image: 'https://i.pinimg.com/736x/07/9e/a0/079ea07198a156f3b6fdf68225030ad3.jpg'
     },
     {
       id: 3,
