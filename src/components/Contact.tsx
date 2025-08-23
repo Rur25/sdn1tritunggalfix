@@ -308,7 +308,9 @@ const Contact = () => {
 
                   <div className="flex items-start">
                     <School className="h-5 w-5 text-blue-600 mr-3 mt-1 flex-shrink-0" />
-                    
+                   
+                  </div>
+
                   <div className="flex items-start">
                     <Calendar className="h-5 w-5 text-blue-600 mr-3 mt-1 flex-shrink-0" />
                     <div>
