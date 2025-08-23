@@ -299,9 +299,9 @@ const Contact = () => {
                     <div>
                       <h3 className="font-semibold text-gray-800">Alamat Lengkap</h3>
                       <p className="text-gray-600">
-                        Jl. Pendidikan No. 123, Kelurahan Tritunggal
+                        JL Raya Tritunggal No.43, Beton, Tritunggal, 
                         <br />
-                        Kecamatan Babat, Kota Lamongan
+                        Kec. Babat, Kabupaten Lamongan, Jawa Timur 62271
                       </p>
                     </div>
                   </div>
