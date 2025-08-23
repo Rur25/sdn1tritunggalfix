@@ -62,7 +62,7 @@ const Home = () => {
             <div className="relative">
               <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20">
                 <img
-                  src="https://images.pexels.com/photos/8613069/pexels-photo-8613069.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  src="https://i.pinimg.com/736x/a9/d8/90/a9d890649fedb9a454089eff3749b16d.jpg"
                   alt="Siswa SD 1 Tritunggal"
                   className="w-full h-80 object-cover rounded-2xl shadow-2xl"
                 />
