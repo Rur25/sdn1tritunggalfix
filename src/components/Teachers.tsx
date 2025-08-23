@@ -191,20 +191,22 @@ const Teachers = () => {
                   </div>
                 </div>
 
-                <div className="mb-4">
-                  <h4 className="text-sm font-semibold text-gray-800 mb-2 flex items-center">
-                    <Award className="h-4 w-4 mr-2 text-yellow-500" />
-                    Prestasi:
-                  </h4>
-                  <ul className="text-sm text-gray-600 space-y-1">
-                    {teacher.achievements.map((achievement, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <span className="text-blue-500 mr-2">•</span>
-                        <span>{achievement}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                {teacher.achievements && teacher.achievements.length > 0 && (
+                  <div className="mb-4">
+                    <h4 className="text-sm font-semibold text-gray-800 mb-2 flex items-center">
+                      <Award className="h-4 w-4 mr-2 text-yellow-500" />
+                      Prestasi:
+                    </h4>
+                    <ul className="text-sm text-gray-600 space-y-1">
+                      {teacher.achievements.map((achievement, idx) => (
+                        <li key={idx} className="flex items-start">
+                          <span className="text-blue-500 mr-2">•</span>
+                          <span>{achievement}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
 
                 <div className="pt-4 border-t border-gray-200">
                   <a
