@@ -9,9 +9,7 @@ const Teachers = () => {
       position: 'Kepala Sekolah',
       subject: 'Manajemen Sekolah',
       education: 'S1 Pendidikan Dasar',
-      experience: '20 tahun',
-      achievements: ['Kepala Sekolah Berprestasi 2022', 'Sertifikat ISO 9001'],
-      email: 'sari.indrawati@sd1tritunggal.sch.id',
+      
       image: 'https://images.pexels.com/photos/8471691/pexels-photo-8471691.jpeg?auto=compress&cs=tinysrgb&w=400',
       description: 'Memimpin dengan visi pendidikan yang holistik dan berfokus pada pengembangan karakter siswa.'
     },
