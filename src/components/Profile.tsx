@@ -1,12 +1,12 @@
 import React from "react";
-import { School, Award, Users, BookOpen, Cpu, Palette, Music, Trophy } from "lucide-react";
+import { School, Award, Users, BookOpen, Cpu, Palette, Music, Trophy,chef } from "lucide-react";
 
 const Profile = () => {
   const facilities = [
     { icon: BookOpen, name: "Perpustakaan Modern", description: "Koleksi buku lengkap dengan ruang baca yang nyaman" },
  
     { icon: Palette, name: "Ruang Seni", description: "Studio seni untuk mengembangkan kreativitas siswa" },
-    { icon: Music, name: "Studio Musik", description: "Ruang musik dengan alat musik lengkap" },
+    { icon: chef, name: "Studio Musik", description: "Ruang musik dengan alat musik lengkap" },
   ];
 
   const achievements = [
