@@ -308,8 +308,38 @@ const Contact = () => {
 
                   <div className="flex items-start">
                     <School className="h-5 w-5 text-blue-600 mr-3 mt-1 flex-shrink-0" />
-                   
+                    <div>
+                      <h3 className="font-semibold text-gray-800">Jam Kunjungan</h3>
+                      <p className="text-gray-600">
+                        Senin - Jumat: 08:00 - 15:00
+                        <br />
+                        Sabtu: 08:00 - 12:00
+                        <br />
+                        Minggu: Tutup
+                      </p>
+                    </div>
                   </div>
+                </div>
+              </div>
+
+              {/* Call to Action */}
+              <div className="bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl p-6 text-center">
+                <h3 className="text-xl font-bold text-gray-800 mb-2">Butuh Respon Cepat?</h3>
+                <p className="text-gray-700 mb-4">Hubungi langsung via WhatsApp untuk informasi urgent</p>
+                <a href="https://wa.me/6283122035308" target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center">
+                  <MessageCircle className="h-5 w-5 mr-2" />
+                  WhatsApp Kami
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default Contact;
 
                     <div>
                       <h3 className="font-semibold text-gray-800">Jam Kunjungan</h3>
