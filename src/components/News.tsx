@@ -19,7 +19,7 @@ const News = () => {
     },
     {
       id: 2,
-      title: 'Siswa SD 1 Tritunggal Raih Juara 1 Olimpiade Matematika',
+      title: 'Pramuka SDN 1 Tritunggal ',
       excerpt: 'Di lapangan sekolah, para siswa tampak berbaris rapi dengan seragam pramuka lengkap. Wajah mereka memancarkan semangat dan keceriaan. Kegiatan dimulai dengan upacara pembukaan, lalu dilanjutkan dengan berbagai aktivitas seru seperti baris-berbaris, permainan kekompakan, serta latihan keterampilan tali-temali.',
       content: 'Di bawah bimbingan pembina pramuka, para siswa belajar tentang disiplin, kerja sama, dan tanggung jawab.',
       date: '10 Januari 2024',
