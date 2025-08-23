@@ -5,7 +5,7 @@ const Profile = () => {
   const facilities = [
     { icon: BookOpen, name: "Perpustakaan Modern", description: "Koleksi buku lengkap dengan ruang baca yang nyaman" },
  
-    { icon: Palette, name: "Kantin", description: "Di kantin ini tersedia beragam pilihan makanan dan minuman yang sehat, higienis, serta terjangkau, sehingga siswa dapat beristirahat dan mengisi energi setelah mengikuti kegiatan belajar." },
+    { icon: chef, name: "Kantin", description: "Di kantin ini tersedia beragam pilihan makanan dan minuman yang sehat, higienis, serta terjangkau, sehingga siswa dapat beristirahat dan mengisi energi setelah mengikuti kegiatan belajar." },
     
   ];
 
