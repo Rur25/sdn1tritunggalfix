@@ -311,9 +311,7 @@ const Contact = () => {
                    
                   </div>
 
-                  <div className="flex items-start">
-                    <Calendar className="h-5 w-5 text-blue-600 mr-3 mt-1 flex-shrink-0" />
-                    <div>
+                 
                       <h3 className="font-semibold text-gray-800">Jam Kunjungan</h3>
                       <p className="text-gray-600">
                         Senin - Jumat: 08:00 - 15:00
