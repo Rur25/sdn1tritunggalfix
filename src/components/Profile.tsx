@@ -22,7 +22,11 @@ const Profile = () => {
     <div className="animate-fade-in">
       {/* Header Section */}
       <section className="bg-gradient-to-r from-blue-600 to-purple-600 text-white section-padding">
-         style={{ backgroundImage: "url('/public/logo.png')" }}
+         <img 
+    src="/public/logo.png" 
+    alt="Gambar Header" 
+    className="rounded-2xl shadow-lg w-full max-w-4xl"
+  />
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Profil Sekolah</h1>
           <p className="text-xl text-blue-100 max-w-3xl mx-auto">Mengenal lebih dekat SD 1 Tritunggal, sekolah yang berkomitmen memberikan pendidikan terbaik untuk masa depan cerah anak-anak Indonesia.</p>
