@@ -217,7 +217,7 @@ const Teachers = () => {
                     className="flex items-center justify-center text-blue-600 hover:text-blue-800 transition-colors font-medium"
                   >
                     <Mail className="h-4 w-4 mr-2" />
-                    Kirim Email
+                    Kirim pesan
                   </a>
                 </div>
               </div>
