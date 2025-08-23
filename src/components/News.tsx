@@ -25,7 +25,7 @@ const News = () => {
       date: '10 Januari 2024',
       time: '14:30',
       author: 'Guru Extra',
-      category: 'Prestasi',
+      category: 'Extra',
       featured: false,
       image: 'https://i.pinimg.com/736x/07/9e/a0/079ea07198a156f3b6fdf68225030ad3.jpg'
     },
