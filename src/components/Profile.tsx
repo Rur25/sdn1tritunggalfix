@@ -6,7 +6,7 @@ const Profile = () => {
     { icon: BookOpen, name: "Perpustakaan Modern", description: "Koleksi buku lengkap dengan ruang baca yang nyaman" },
  
     { icon: Palette, name: "Ruang Seni", description: "Studio seni untuk mengembangkan kreativitas siswa" },
-    { icon: chef, name: "Studio Musik", description: "Ruang musik dengan alat musik lengkap" },
+    
   ];
 
   const achievements = [
