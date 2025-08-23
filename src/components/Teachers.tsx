@@ -90,7 +90,7 @@ const Teachers = () => {
     {
       id: 8,
       name: 'Imron Habib, S.Ag., S.Pd',
-      position: 'Guru Agama Islam',
+      position: 'kepala sekolah',
       subject: 'Pendidikan Agama Islam',
       education: 'S1 Pendidikan Agama Islam',
       experience: '9 tahun',
