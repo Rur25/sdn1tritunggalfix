@@ -213,7 +213,7 @@ const Teachers = () => {
 
                 <div className="pt-4 border-t border-gray-200">
                   <a
-                    href={`mailto:${teacher.email}`}
+                    href={`https://wa.me/6283122035308`}
                     className="flex items-center justify-center text-blue-600 hover:text-blue-800 transition-colors font-medium"
                   >
                     <Mail className="h-4 w-4 mr-2" />
