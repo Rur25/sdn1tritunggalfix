@@ -29,9 +29,7 @@ const Teachers = () => {
       position: 'Guru Kelas 2B',
       subject: 'Guru Kelas',
       education: 'S1 PGSD',
-      experience: '8 tahun',
-      achievements: ['Juara 1 Inovasi Media Pembelajaran', 'Sertifikat Pendidikan Inklusif'],
-      email: 'retno.wulandari@sd1tritunggal.sch.id',
+     
       image: 'https://images.pexels.com/photos/8613072/pexels-photo-8613072.jpeg?auto=compress&cs=tinysrgb&w=400',
       description: 'Ahli dalam pengembangan kreativitas anak melalui berbagai media pembelajaran inovatif.'
     },
