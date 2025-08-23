@@ -114,8 +114,8 @@ const Teachers = () => {
   ];
 
   const stats = [
-    { icon: Users, label: 'Total Guru', value: '25' },
-    { icon: GraduationCap, label: 'Guru S1', value: '23' },
+    { icon: Users, label: 'Total Guru', value: '9' },
+    { icon: GraduationCap, label: 'Guru S1', value: '9' },
     { icon: Award, label: 'Guru Berprestasi', value: '8' },
     { icon: Users, label: 'Guru Tersertifikasi', value: '20' },
   ];
