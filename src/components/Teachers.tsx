@@ -5,7 +5,7 @@ const Teachers = () => {
   const teachers = [
     {
       id: 1,
-      name: 'Ibu Sari Indrawati, S.Pd',
+      name: 'Imron Habib, S.Ag., S.Pd',
       position: 'Kepala Sekolah',
       subject: 'Manajemen Sekolah',
       education: 'S1 Pendidikan Dasar',
@@ -89,8 +89,8 @@ const Teachers = () => {
     },
     {
       id: 8,
-      name: 'Imron Habib, S.Ag., S.Pd',
-      position: 'kepala sekolah',
+      name: 'Ibu Nur Aini, S.Pd',
+      position: 'Guru Agama Islam',
       subject: 'Pendidikan Agama Islam',
       education: 'S1 Pendidikan Agama Islam',
       experience: '9 tahun',
@@ -114,10 +114,10 @@ const Teachers = () => {
   ];
 
   const stats = [
-    { icon: Users, label: 'Total Guru', value: '9' },
-    { icon: GraduationCap, label: 'Guru S1', value: '9' },
-   
-    { icon: Users, label: 'Guru Tersertifikasi', value: 'all' },
+    { icon: Users, label: 'Total Guru', value: '25' },
+    { icon: GraduationCap, label: 'Guru S1', value: '23' },
+    { icon: Award, label: 'Guru Berprestasi', value: '8' },
+    { icon: Users, label: 'Guru Tersertifikasi', value: '20' },
   ];
 
   return (
