@@ -4,7 +4,7 @@ import { School, Award, Users, BookOpen, Cpu, Palette, Music, Trophy } from "luc
 const Profile = () => {
   const facilities = [
     { icon: BookOpen, name: "Perpustakaan Modern", description: "Koleksi buku lengkap dengan ruang baca yang nyaman" },
-    { icon: Cpu, name: "Lab Komputer", description: "Fasilitas komputer terbaru untuk pembelajaran teknologi" },
+ 
     { icon: Palette, name: "Ruang Seni", description: "Studio seni untuk mengembangkan kreativitas siswa" },
     { icon: Music, name: "Studio Musik", description: "Ruang musik dengan alat musik lengkap" },
   ];
