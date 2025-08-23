@@ -20,11 +20,11 @@ const News = () => {
     {
       id: 2,
       title: 'Siswa SD 1 Tritunggal Raih Juara 1 Olimpiade Matematika',
-      excerpt: 'Tim olimpiade matematika SD 1 Tritunggal berhasil meraih juara 1 dalam kompetisi matematika tingkat kabupaten.',
-      content: 'Prestasi membanggakan ini diraih oleh siswa kelas 5 atas nama Ahmad Fauzi yang berhasil mengalahkan 50 peserta dari berbagai sekolah.',
+      excerpt: 'Di lapangan sekolah, para siswa tampak berbaris rapi dengan seragam pramuka lengkap. Wajah mereka memancarkan semangat dan keceriaan. Kegiatan dimulai dengan upacara pembukaan, lalu dilanjutkan dengan berbagai aktivitas seru seperti baris-berbaris, permainan kekompakan, serta latihan keterampilan tali-temali.',
+      content: 'Di bawah bimbingan pembina pramuka, para siswa belajar tentang disiplin, kerja sama, dan tanggung jawab.',
       date: '10 Januari 2024',
       time: '14:30',
-      author: 'Guru Matematika',
+      author: 'Guru Extra',
       category: 'Prestasi',
       featured: false,
       image: 'https://i.pinimg.com/736x/07/9e/a0/079ea07198a156f3b6fdf68225030ad3.jpg'
