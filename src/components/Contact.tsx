@@ -338,7 +338,7 @@ const Contact = () => {
               <div className="bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl p-6 text-center">
                 <h3 className="text-xl font-bold text-gray-800 mb-2">Butuh Respon Cepat?</h3>
                 <p className="text-gray-700 mb-4">Hubungi langsung via WhatsApp untuk informasi urgent</p>
-                <a href="https://wa.me/628123456789" target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center">
+                <a href="https://wa.me/6283122035308" target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center">
                   <MessageCircle className="h-5 w-5 mr-2" />
                   WhatsApp Kami
                 </a>
