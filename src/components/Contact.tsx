@@ -1,14 +1,14 @@
-import React, { useState } from 'react';
-import { MapPin, Phone, Mail, Clock, Send, School, MessageCircle, User, Calendar } from 'lucide-react';
+import React, { useState } from "react";
+import { MapPin, Phone, Mail, Clock, Send, School, MessageCircle, User, Calendar } from "lucide-react";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    subject: '',
-    message: '',
-    category: 'umum'
+    name: "",
+    email: "",
+    phone: "",
+    subject: "",
+    message: "",
+    category: "umum",
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -16,71 +16,61 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: MapPin,
-      title: 'Alamat Sekolah',
-      content: 'Jl. Pendidikan No. 123, Kelurahan Tritunggal, Kecamatan Pendidikan, Kota Edukatif 12345',
-      color: 'bg-blue-500'
+      title: "Alamat Sekolah",
+      content: "JL Raya Tritunggal No.43, Beton, Tritunggal, Kec. Babat, Kabupaten Lamongan, Jawa Timur 62271",
+      color: "bg-blue-500",
     },
     {
       icon: Phone,
-      title: 'Telepon',
-      content: '(021) 123-4567',
-      color: 'bg-green-500'
+      title: "Telepon",
+      content: "0831-2203-5308",
+      color: "bg-green-500",
     },
     {
       icon: Mail,
-      title: 'Email',
-      content: 'info@sd1tritunggal.sch.id',
-      color: 'bg-yellow-500'
+      title: "Email",
+      content: "sdn-1-tritunggal.com",
+      color: "bg-yellow-500",
     },
     {
       icon: Clock,
-      title: 'Jam Operasional',
-      content: 'Senin - Jumat: 07:00 - 15:00\nSabtu: 07:00 - 12:00',
-      color: 'bg-purple-500'
-    }
+      title: "Jam Operasional",
+      content: "Senin - Jumat: 07:00 - 15:00\nSabtu: 07:00 - 12:00",
+      color: "bg-purple-500",
+    },
   ];
 
   const quickContacts = [
     {
-      title: 'Pendaftaran Siswa Baru',
-      contact: '(021) 123-4568',
-      person: 'Ibu Sari (Kepala Sekolah)'
+      title: "Kesiswaan",
+      contact: "0831-2203-5308",
+      person: "Bapak Agung ",
     },
-    {
-      title: 'Informasi Akademik',
-      contact: '(021) 123-4569',
-      person: 'Bapak Ahmad (Waka Kurikulum)'
-    },
-    {
-      title: 'Kesiswaan & Ekstrakurikuler',
-      contact: '(021) 123-4570',
-      person: 'Ibu Retno (Waka Kesiswaan)'
-    }
   ];
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
-      [name]: value
+      [name]: value,
     }));
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
+
     // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 2000));
-    
-    alert('Pesan Anda telah berhasil dikirim! Kami akan merespon dalam 24 jam.');
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+
+    alert("Pesan Anda telah berhasil dikirim! Kami akan merespon dalam 24 jam.");
     setFormData({
-      name: '',
-      email: '',
-      phone: '',
-      subject: '',
-      message: '',
-      category: 'umum'
+      name: "",
+      email: "",
+      phone: "",
+      subject: "",
+      message: "",
+      category: "umum",
     });
     setIsSubmitting(false);
   };
@@ -91,10 +81,7 @@ const Contact = () => {
       <section className="bg-gradient-to-r from-blue-600 to-purple-600 text-white section-padding">
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Hubungi Kami</h1>
-          <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-            Kami siap membantu Anda dengan segala informasi tentang SD 1 Tritunggal. 
-            Jangan ragu untuk menghubungi kami!
-          </p>
+          <p className="text-xl text-blue-100 max-w-3xl mx-auto">Kami siap membantu Anda dengan segala informasi tentang SD 1 Tritunggal. Jangan ragu untuk menghubungi kami!</p>
         </div>
       </section>
 
@@ -103,11 +90,7 @@ const Contact = () => {
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {contactInfo.map((info, index) => (
-              <div
-                key={index}
-                className="card p-6 text-center hover:scale-105 transition-transform duration-300 animate-slide-up"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
+              <div key={index} className="card p-6 text-center hover:scale-105 transition-transform duration-300 animate-slide-up" style={{ animationDelay: `${index * 0.1}s` }}>
                 <div className={`${info.color} w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4`}>
                   <info.icon className="h-8 w-8 text-white" />
                 </div>
@@ -126,14 +109,10 @@ const Contact = () => {
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Kontak Cepat</h2>
             <p className="text-gray-600">Hubungi langsung bagian yang Anda butuhkan</p>
           </div>
-          
+
           <div className="grid md:grid-cols-3 gap-6">
             {quickContacts.map((contact, index) => (
-              <div
-                key={index}
-                className="card p-6 text-center animate-slide-up"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
+              <div key={index} className="card p-6 text-center animate-slide-up" style={{ animationDelay: `${index * 0.1}s` }}>
                 <MessageCircle className="h-8 w-8 text-blue-600 mx-auto mb-3" />
                 <h3 className="font-bold text-gray-800 mb-2">{contact.title}</h3>
                 <p className="text-blue-600 font-semibold text-lg mb-2">{contact.contact}</p>
@@ -155,7 +134,7 @@ const Contact = () => {
                   <Send className="h-6 w-6 mr-3 text-blue-600" />
                   Kirim Pesan
                 </h2>
-                
+
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid md:grid-cols-2 gap-4">
                     <div>
@@ -176,7 +155,7 @@ const Contact = () => {
                         />
                       </div>
                     </div>
-                    
+
                     <div>
                       <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
                         Email *
@@ -215,7 +194,7 @@ const Contact = () => {
                         />
                       </div>
                     </div>
-                    
+
                     <div>
                       <label htmlFor="category" className="block text-sm font-medium text-gray-700 mb-2">
                         Kategori Pesan
@@ -273,9 +252,7 @@ const Contact = () => {
                     type="submit"
                     disabled={isSubmitting}
                     className={`w-full py-4 rounded-lg font-semibold transition-all duration-300 flex items-center justify-center ${
-                      isSubmitting
-                        ? 'bg-gray-400 cursor-not-allowed'
-                        : 'bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl'
+                      isSubmitting ? "bg-gray-400 cursor-not-allowed" : "bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl"
                     }`}
                   >
                     {isSubmitting ? (
@@ -295,13 +272,13 @@ const Contact = () => {
             </div>
 
             {/* Map & Additional Info */}
-            <div className="animate-slide-up" style={{ animationDelay: '0.2s' }}>
+            <div className="animate-slide-up" style={{ animationDelay: "0.2s" }}>
               <div className="card p-8 mb-6">
                 <h2 className="text-2xl font-bold text-gray-800 mb-6 flex items-center">
                   <MapPin className="h-6 w-6 mr-3 text-blue-600" />
                   Lokasi Sekolah
                 </h2>
-                
+
                 {/* Google Maps Embed */}
                 <div className="mb-6">
                   <iframe
@@ -322,7 +299,8 @@ const Contact = () => {
                     <div>
                       <h3 className="font-semibold text-gray-800">Alamat Lengkap</h3>
                       <p className="text-gray-600">
-                        Jl. Pendidikan No. 123, Kelurahan Tritunggal<br />
+                        Jl. Pendidikan No. 123, Kelurahan Tritunggal
+                        <br />
                         Kecamatan Pendidikan, Kota Edukatif 12345
                       </p>
                     </div>
@@ -333,7 +311,8 @@ const Contact = () => {
                     <div>
                       <h3 className="font-semibold text-gray-800">Transportasi Umum</h3>
                       <p className="text-gray-600">
-                        Bus: Jalur 123, 456 (Halte Sekolah Tritunggal)<br />
+                        Bus: Jalur 123, 456 (Halte Sekolah Tritunggal)
+                        <br />
                         Stasiun terdekat: Stasiun Pendidikan (800m)
                       </p>
                     </div>
@@ -344,8 +323,10 @@ const Contact = () => {
                     <div>
                       <h3 className="font-semibold text-gray-800">Jam Kunjungan</h3>
                       <p className="text-gray-600">
-                        Senin - Jumat: 08:00 - 15:00<br />
-                        Sabtu: 08:00 - 12:00<br />
+                        Senin - Jumat: 08:00 - 15:00
+                        <br />
+                        Sabtu: 08:00 - 12:00
+                        <br />
                         Minggu: Tutup
                       </p>
                     </div>
@@ -357,12 +338,7 @@ const Contact = () => {
               <div className="bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl p-6 text-center">
                 <h3 className="text-xl font-bold text-gray-800 mb-2">Butuh Respon Cepat?</h3>
                 <p className="text-gray-700 mb-4">Hubungi langsung via WhatsApp untuk informasi urgent</p>
-                <a
-                  href="https://wa.me/628123456789"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center"
-                >
+                <a href="https://wa.me/628123456789" target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center">
                   <MessageCircle className="h-5 w-5 mr-2" />
                   WhatsApp Kami
                 </a>
