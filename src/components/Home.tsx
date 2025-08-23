@@ -37,7 +37,7 @@ const Home = () => {
         <img 
     src="https://i.pinimg.com/736x/a9/d8/90/a9d890649fedb9a454089eff3749b16d.jpg" 
     alt="Gambar Header" 
-    className="rounded-2xl shadow-lg w-full max-w-4xl"
+    className="rounded-2xl shadow-lg w-[600px] h-[300px] object-cover"
   />
         
         <div className="absolute inset-0 bg-black opacity-10"></div>
