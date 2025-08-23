@@ -15,7 +15,7 @@ const News = () => {
       author: 'Admin Sekolah',
       category: 'Pengumuman',
       featured: true,
-      image: 'https://i.pinimg.com/736x/6c/2b/9b/6c2b9bfbaff98eb72a7bf674c9cdd62e.jpg'
+      image: 'https://i.pinimg.com/736x/68/4f/61/684f612f7532cf4ac28b29cd8c8a6feb.jpg'
     },
     {
       id: 2,
